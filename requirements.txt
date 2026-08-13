@@ -1,0 +1,31 @@
+# Versions pinned to match the environments the notebooks were run in.
+# The notebooks span four modules with partly divergent dependency sets;
+# for a clean run, install per-module rather than all at once.
+
+# --- Module 1: structured + multimodal extraction ---
+ibm-watsonx-ai==1.4.7
+pydantic==2.12.4
+numpy==2.3.4
+matplotlib==3.10.7
+pillow
+
+# --- Module 2: multimodal RAG ---
+torch
+torchvision
+langchain==0.3.27
+langchain-community==0.3.31
+langchain-chroma==0.2.6
+sentence-transformers==2.7.0
+transformers
+
+# --- Module 3: multi-agent system + chatbot ---
+openai==1.99.9
+langchain-openai==0.2.0
+langgraph==0.2.0
+gradio==4.29.0
+
+# --- Module 4: MCP server / client / host ---
+fastmcp==3.1.0
+mcp==1.25.0
+anthropic==0.84.0
+langchain-ibm==1.0.4
